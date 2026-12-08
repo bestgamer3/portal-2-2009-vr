@@ -1,0 +1,13 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+ _GetSystemDirectoryA@8
+ _LoadLibraryA@4
+ _GetProcAddress@8
+ _GetModuleHandleA@4
+ _GetModuleFileNameA@12
+ _CreateFileA@28
+ _WriteFile@20
+ _CloseHandle@4
+ _InterlockedCompareExchange@12
+ _InterlockedExchange@8
+ _Sleep@4
