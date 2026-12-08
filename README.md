@@ -3,7 +3,7 @@
 
 An experimental virtual reality mod for the **2009 Portal 2 prototype**, bringing tracked headset movement, motion-controller aiming, portal firing, object interaction and thumbstick locomotion to the original Direct3D 9 build.
 
-**Current build:** Phase 5N | **Platform:** Windows (32-bit game) | **VR runtime:** SteamVR / OpenVR | **Development headset:** Oculus Rift CV1 with Touch controllers
+**Current build:** v1.0.0 | **Platform:** Windows | **VR runtime:** SteamVR / OpenVR | **Development headset that was tested on** Oculus Rift CV1 with Touch controllers
 
 > This is an unofficial, experimental mod. It requires your own compatible 2009 prototype installation. The game itself is not included.
 
