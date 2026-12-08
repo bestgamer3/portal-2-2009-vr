@@ -21,10 +21,6 @@ An experimental virtual reality mod for the **2009 Portal 2 prototype**, bringin
 
 ## VR controls
 
-<p align="center">
-  <img src="assets/vr-controls.png" alt="Portal 2 2009 VR controller keybinds: left stick movement and jump; right trigger green portal, grip blue portal, B interact, right stick snap turn and crouch." width="650">
-</p>
-
 | Controller | Input | Action |
 | --- | --- | --- |
 | Left | Thumbstick | Walk / strafe |
